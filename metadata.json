@@ -1,0 +1,6 @@
+{
+  "name": "SIERA BEACH HOTEL | Rushikonda, Visakhapatnam",
+  "description": "Official website for SIERA BEACH HOTEL in Rushikonda, Visakhapatnam. Explore rooms, coastal amenities, nearby Vizag attractions, and send direct WhatsApp booking enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

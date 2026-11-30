@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace [DOMAIN_WILL_BE_PROVIDED_LATER] with your live HTTPS domain before Google Search Console submission
+Sitemap: https://[DOMAIN_WILL_BE_PROVIDED_LATER]/sitemap.xml
